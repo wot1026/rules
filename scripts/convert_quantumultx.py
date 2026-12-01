@@ -62,6 +62,9 @@ UNSUPPORTED_TYPES = {"PROCESS-NAME", "AND", "OR", "NOT", "DEST-PORT"}
 # 支持 no-resolve 参数的类型（跟 Surge 一致：IP 类规则）
 NO_RESOLVE_TYPES = {"IP-CIDR", "IP-CIDR6", "IP-ASN"}
 
+# 上游本身是拦截规则的规则集（整理步骤会去掉行内策略，这里补回 reject）
+REJECT_RULESETS = {"Update", "Ads_limbopro"}
+
 
 def strip_inline_comment(line: str) -> str:
     """
@@ -155,7 +158,8 @@ def convert_one(path: str) -> dict:
     out_lines = []
     skipped = {}
     for raw_line in lines:
-        converted, skipped_type = convert_line(raw_line, ruleset_name)
+        policy = "reject" if ruleset_name in REJECT_RULESETS else ruleset_name
+        converted, skipped_type = convert_line(raw_line, policy)
         if skipped_type:
             skipped[skipped_type] = skipped.get(skipped_type, 0) + 1
         if converted is not None:
