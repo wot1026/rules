@@ -1,12 +1,12 @@
 #!name=Google搜索重定向
 #!desc=将Google搜索重定向至.com域名，如遇频繁跳转请禁用本插件。
 #App链接=
-#!author=可莉🅥[https://github.com/wot1026/rules/blob/X/Loon/Readme.md]
+#!author=可莉🅥[https://github.com/wot1026/rules/blob/main/README.md]
 #!tag=去广告
 #!system=
 #!system_version=
 #!loon_version=3.5.1(998)
-#!homepage=https://github.com/wot1026/rules/raw/X/Loon/Plugin/Kelee/Google.plugin
+#!homepage=https://github.com/wot1026/rules/raw/main/Loon/Plugin/Kelee/Google.plugin
 #!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Google.png
 #!date=2026-10-02 13:57:49
 

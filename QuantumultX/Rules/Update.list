@@ -1,12 +1,12 @@
 # 规则名称: Update
 # 规则统计: 9
 
+HOST,appldnld.apple.com,reject
+HOST,gdmf.apple.com,reject
+HOST,mesu.apple.com,reject
+HOST,ns.itunes.apple.com,reject
+HOST,xp.apple.com,reject
 HOST-SUFFIX,ads.internal.unity3d.com,reject
 HOST-SUFFIX,ads.prd.ie.internal.unity3d.com,reject
 HOST-SUFFIX,iadsdk.apple.com,reject
 HOST-SUFFIX,unityads.unity3d.com,reject
-host,appldnld.apple.com,reject
-host,gdmf.apple.com,reject
-host,mesu.apple.com,reject
-host,ns.itunes.apple.com,reject
-host,xp.apple.com,reject

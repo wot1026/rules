@@ -1,16 +1,11 @@
 # 规则名称: CDN
-# 规则统计: 4783
+# 规则统计: 4782
 
 domain_set:
-  - 7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
-  - cdn-msp.18comic.org
-  - cdn-msp.18comic.vip
-  - cdn-msp.jmcomic-zzz.one
-  - cdn-msp.jmcomic.me
   - 0x0.st
   - 3dna.nationbuilder.com
   - 4gtvimg2.4gtv.tv
-  - 7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+  - 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - a-cdn.anthropic.com
   - a-tiles.locationiq.com
   - a.deviantart.net
@@ -526,6 +521,10 @@ domain_set:
   - cdn-media-1.freecodecamp.org
   - cdn-media-2.freecodecamp.org
   - cdn-mobile.aptoide.com
+  - cdn-msp.18comic.org
+  - cdn-msp.18comic.vip
+  - cdn-msp.jmcomic-zzz.one
+  - cdn-msp.jmcomic.me
   - cdn-node.diskpart.com
   - cdn-nsbus.ui.com
   - cdn-o.suno.com

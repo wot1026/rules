@@ -1,11 +1,11 @@
 # 规则名称: Taida
 # 规则统计: 51
 
-HOST,login.windows.net,Taida
 HOST,apac.ng.msg.teams.microsoft.com,Taida
 HOST,api-apac.flightproxy.teams.microsoft.com,Taida
 HOST,api.userstore.skype.com,Taida
 HOST,go.trouter.teams.microsoft.com,Taida
+HOST,login.windows.net,Taida
 HOST,presence.teams.microsoft.com,Taida
 HOST,teams.events.data.microsoft.com,Taida
 HOST,teams.microsoft.com,Taida

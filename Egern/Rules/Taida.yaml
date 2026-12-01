@@ -2,11 +2,11 @@
 # 规则统计: 51
 
 domain_set:
-  - login.windows.net
   - apac.ng.msg.teams.microsoft.com
   - api-apac.flightproxy.teams.microsoft.com
   - api.userstore.skype.com
   - go.trouter.teams.microsoft.com
+  - login.windows.net
   - presence.teams.microsoft.com
   - teams.events.data.microsoft.com
   - teams.microsoft.com

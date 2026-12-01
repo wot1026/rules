@@ -1,0 +1,6 @@
+# 规则名称: xAI
+# 规则统计: 3
+
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,x.ai
+

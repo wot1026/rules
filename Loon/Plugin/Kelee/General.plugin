@@ -1,7 +1,7 @@
 #!name=🍟 Fries: 🌐 General Enhanced
 #!desc=(📱 iOS版) 1.添加跳过代理部分段内容 2.添加返回真实IP段内容 3.添加不可MitM的域名，防止打断连接
-#!author=VirgilClyne[https://github.com/wot1026/rules/blob/X/Loon/Readme.md]
-#!homepage=https://github.com/wot1026/rules/raw/X/Loon/Plugin/Kelee/General.plugin
+#!author=VirgilClyne[https://github.com/wot1026/rules/blob/main/README.md]
+#!homepage=https://github.com/wot1026/rules/raw/main/Loon/Plugin/Kelee/General.plugin
 #!icon=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Bypass.png
 #!category=🍟 Fries
 

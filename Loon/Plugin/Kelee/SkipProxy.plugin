@@ -1,12 +1,12 @@
 #!name = Skip Proxy and Real-IP Lists
 #!desc = 跳过部分应用的代理检测
 #App链接=
-#!author = mieqq[https://github.com/wot1026/rules/blob/X/Loon/Readme.md]
+#!author = mieqq[https://github.com/wot1026/rules/blob/main/README.md]
 #!tag = 功能增强
 #!system = 
 #!system_version = 
 #!loon_version = 3.5.3(1014)
-#!homepage=https://github.com/wot1026/rules/raw/X/Loon/Plugin/Kelee/SkipProxy.plugin
+#!homepage=https://github.com/wot1026/rules/raw/main/Loon/Plugin/Kelee/SkipProxy.plugin
 #!icon = https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Other/SkipProxy.png
 #!date = 2026-11-02 21:00
 

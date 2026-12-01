@@ -1,7 +1,7 @@
 #!name=BiliBili每日等级任务
 #!desc=定时任务及Cookie获取
-#!author= MartinsKing（@ClydeTime）[https://github.com/wot1026/rules/blob/X/Loon/Readme.md]
-#!homepage=https://github.com/wot1026/rules/raw/X/Loon/Plugin/Kelee/BiliBiliDailyBonus.plugin
+#!author= MartinsKing（@ClydeTime）[https://github.com/wot1026/rules/blob/main/README.md]
+#!homepage=https://github.com/wot1026/rules/raw/main/Loon/Plugin/Kelee/BiliBiliDailyBonus.plugin
 #!icon=https://raw.githubusercontent.com/ClydeTime/BiliBili/main/database/icon_Avatar.png
 #!category= MK
 # 现将获取cookie与定时任务合并为一个模块

@@ -1,7 +1,7 @@
 #!name=🍟 Fries: 🚫 Block HTTPDNS
 #!desc=阻止常见的 HTTPDNS 服务器
-#!author=VirgilClyne[https://github.com/wot1026/rules/blob/X/Loon/Readme.md]
-#!homepage=https://github.com/wot1026/rules/raw/X/Loon/Plugin/Kelee/HTTPDNS.Block.plugin
+#!author=VirgilClyne[https://github.com/wot1026/rules/blob/main/README.md]
+#!homepage=https://github.com/wot1026/rules/raw/main/Loon/Plugin/Kelee/HTTPDNS.Block.plugin
 #!icon=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Server.png
 #!category=🍟 Fries
 

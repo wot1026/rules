@@ -1,12 +1,12 @@
 #!name=网易云音乐去广告
 #!desc=过滤网易云音乐广告，并允许自定义界面。
 #App链接=https://apps.apple.com/app/id590338362
-#!author=RuCu6[https://github.com/RuCu6], Keywos[https://github.com/wot1026/rules/blob/X/Loon/Readme.md]
+#!author=RuCu6[https://github.com/RuCu6], Keywos[https://github.com/wot1026/rules/blob/main/README.md]
 #!tag=去广告
 #!system=
 #!system_version=
 #!loon_version=3.5.1(998)
-#!homepage=https://github.com/wot1026/rules/raw/X/Loon/Plugin/Kelee/NeteaseCloudMusic_remove_ads.plugin
+#!homepage=https://github.com/wot1026/rules/raw/main/Loon/Plugin/Kelee/NeteaseCloudMusic_remove_ads.plugin
 #!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/NeteaseCloudMusic.png
 #!date=2026-10-02 13:57:49
 
@@ -46,12 +46,12 @@ request if ${url} ~= /^https?:\/\/interface\d?\.music\.163\.com\/w?eapi\/(?:acti
 request if ${url} ~= /^https:\/\/interface\d\.music\.163\.com\/eapi\/my\/podcast\/tab\/recommend/i then reject_dict(200)
 
 [Script]
-response if ${url} ~= /^https?:\/\/interface\d?\.music\.163\.com\/eapi\/(?:batch|v2\/resource\/comment\/floor\/get)/i then script("https://github.com/wot1026/rules/raw/X/Loon/Plugin/Kelee/Script/NeteaseCloudMusic_remove_ads.js") with tag="评论区、热推、有话想说、分享一下、歌曲下的祝福等小提示", timeout=20, requires_body=true, binary_body_mode=true
-response if ${url} ~= /^https?:\/\/interface\d?\.music\.163\.com\/eapi\/(?:homepage\/block\/page|link\/page\/rcmd\/(?:block\/resource\/multi\/refresh|resource\/show))/i then script("https://github.com/wot1026/rules/raw/X/Loon/Plugin/Kelee/Script/NeteaseCloudMusic_remove_ads.js", {${PRGG}, ${PRRK}, ${PRDRD}, ${PRSCVPT}, ${PRST}, ${PRRR}, ${HMPR}, ${PRMST}, ${PRCN}}) with tag="推荐、home、主页", timeout=20, requires_body=true, binary_body_mode=true
-response if ${url} ~= /^https?:\/\/interface\d?\.music\.163\.com\/eapi\/link\/home\/framework\/tab/i then script("https://github.com/wot1026/rules/raw/X/Loon/Plugin/Kelee/Script/NeteaseCloudMusic_remove_ads.js", {${MY}, ${DT}, ${FX}}) with tag="底部选项卡", timeout=20, requires_body=true, binary_body_mode=true
-response if ${url} ~= /^https?:\/\/interface\d?\.music\.163\.com\/eapi\/link\/page\/discovery\/resource\/show/i then script("https://github.com/wot1026/rules/raw/X/Loon/Plugin/Kelee/Script/NeteaseCloudMusic_remove_ads.js") with tag="发现页", timeout=20, requires_body=true, binary_body_mode=true
-response if ${url} ~= /^https?:\/\/interface\d?\.music\.163\.com\/eapi\/link\/position\/show\/resource/i then script("https://github.com/wot1026/rules/raw/X/Loon/Plugin/Kelee/Script/NeteaseCloudMusic_remove_ads.js") with tag="我的页面", timeout=20, requires_body=true, binary_body_mode=true
-response if ${url} ~= /^https?:\/\/interface\d?\.music\.163\.com\/eapi\/user\/follow\/users\/mixed\/get/i then script("https://github.com/wot1026/rules/raw/X/Loon/Plugin/Kelee/Script/NeteaseCloudMusic_remove_ads.js") with tag="显示未关注你的人", timeout=20, requires_body=true, binary_body_mode=true
+response if ${url} ~= /^https?:\/\/interface\d?\.music\.163\.com\/eapi\/(?:batch|v2\/resource\/comment\/floor\/get)/i then script("https://github.com/wot1026/rules/raw/main/Loon/Plugin/Kelee/Script/NeteaseCloudMusic_remove_ads.js") with tag="评论区、热推、有话想说、分享一下、歌曲下的祝福等小提示", timeout=20, requires_body=true, binary_body_mode=true
+response if ${url} ~= /^https?:\/\/interface\d?\.music\.163\.com\/eapi\/(?:homepage\/block\/page|link\/page\/rcmd\/(?:block\/resource\/multi\/refresh|resource\/show))/i then script("https://github.com/wot1026/rules/raw/main/Loon/Plugin/Kelee/Script/NeteaseCloudMusic_remove_ads.js", {${PRGG}, ${PRRK}, ${PRDRD}, ${PRSCVPT}, ${PRST}, ${PRRR}, ${HMPR}, ${PRMST}, ${PRCN}}) with tag="推荐、home、主页", timeout=20, requires_body=true, binary_body_mode=true
+response if ${url} ~= /^https?:\/\/interface\d?\.music\.163\.com\/eapi\/link\/home\/framework\/tab/i then script("https://github.com/wot1026/rules/raw/main/Loon/Plugin/Kelee/Script/NeteaseCloudMusic_remove_ads.js", {${MY}, ${DT}, ${FX}}) with tag="底部选项卡", timeout=20, requires_body=true, binary_body_mode=true
+response if ${url} ~= /^https?:\/\/interface\d?\.music\.163\.com\/eapi\/link\/page\/discovery\/resource\/show/i then script("https://github.com/wot1026/rules/raw/main/Loon/Plugin/Kelee/Script/NeteaseCloudMusic_remove_ads.js") with tag="发现页", timeout=20, requires_body=true, binary_body_mode=true
+response if ${url} ~= /^https?:\/\/interface\d?\.music\.163\.com\/eapi\/link\/position\/show\/resource/i then script("https://github.com/wot1026/rules/raw/main/Loon/Plugin/Kelee/Script/NeteaseCloudMusic_remove_ads.js") with tag="我的页面", timeout=20, requires_body=true, binary_body_mode=true
+response if ${url} ~= /^https?:\/\/interface\d?\.music\.163\.com\/eapi\/user\/follow\/users\/mixed\/get/i then script("https://github.com/wot1026/rules/raw/main/Loon/Plugin/Kelee/Script/NeteaseCloudMusic_remove_ads.js") with tag="显示未关注你的人", timeout=20, requires_body=true, binary_body_mode=true
 
 [MitM]
 hostname=interface*.music.163.com

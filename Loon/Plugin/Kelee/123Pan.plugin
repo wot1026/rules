@@ -1,12 +1,12 @@
 #!name = 123云盘
 #!desc = 过滤123云盘应用端及网页端广告，解除网页端流量1G下载限制（请单文件下载，不要文件夹或多文件下载）。
 #App链接=https://apps.apple.com/app/id1597682672
-#!author = 可莉🅥[https://github.com/luestr/ProxyResource/blob/main/README.md], ddgksf2013[https://github.com/wot1026/rules/blob/X/Loon/Readme.md]
+#!author = 可莉🅥[https://github.com/luestr/ProxyResource/blob/main/README.md], ddgksf2013[https://github.com/wot1026/rules/blob/main/README.md]
 #!tag = 去广告, 功能增强
 #!system = 
 #!system_version = 
 #!loon_version = 3.5.3(1014)
-#!homepage=https://github.com/wot1026/rules/raw/X/Loon/Plugin/Kelee/123Pan.plugin
+#!homepage=https://github.com/wot1026/rules/raw/main/Loon/Plugin/Kelee/123Pan.plugin
 #!icon = https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/123Pan-01.png
 #!date = 2026-11-02 21:00
 

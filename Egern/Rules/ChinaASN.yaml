@@ -127,10 +127,10 @@ asn_set:
   - 136188 // 迪庆
   - 136189 // Opera软件技术（北京）有限公司
   - 136190 // 大理
-  - 136191 // YICHANG, 湖北省, P.R.China.
-  - 136192 // Xiangyang, 湖北省, P.R.China.
-  - 136193 // Jingzhou, 湖北省, P.R.China.
-  - 136194 // 黄石, 湖北省, P.R.China.
+  - 136191 // YICHANG,湖北省,P.R.China.
+  - 136192 // Xiangyang,湖北省,P.R.China.
+  - 136193 // Jingzhou,湖北省,P.R.China.
+  - 136194 // 黄石,湖北省,P.R.China.
   - 136195 // 中国电信 Dehong
   - 136197 // 文山
   - 136198 // CHINANET 广东省 Yuexi MAN网络
@@ -199,7 +199,7 @@ asn_set:
   - 137788 // Shanxi Beacon Cloudscape
   - 137791 // 广州 enjoyVC 通讯技术有限公司
   - 137794 // Dahe tianchi (北京) network 有限公司
-  - 137798 // 5/F, Zhujiang Yide Building, 362 Dongfeng Middle Road, Yuexiu District,
+  - 137798 // 5/F,Zhujiang Yide Building,362 Dongfeng Middle Road,Yuexiu District,
   - 137799 // 中国广发银行
   - 137801 // AIPO Cloud (贵州) Technology 有限公司
   - 137804 // China Internet Exchange
@@ -308,7 +308,7 @@ asn_set:
   - 139866 // Ankang Puchuang 网络科技有限公司
   - 139874 // Wu'an Chihong 网络科技有限公司
   - 139887 // CHINANET Shandong Yantai IDC network
-  - 139888 // No.16 Hengcha Rd, Zhuhui, Hengyang, 湖南
+  - 139888 // No.16 Hengcha Rd,Zhuhui,Hengyang,湖南
   - 139908 // Karamay Hzon 网络科技Development 有限公司
   - 140043 // 广州 Jinggong信息科技有限公司
   - 140053 // 中国电信
@@ -490,7 +490,7 @@ asn_set:
   - 140903 // 中国电信
   - 140936 // SUNNET Global Network
   - 140979 // China Unicom 上海 FuTe IDC network
-  - 141025 // Shenyang MAN, Liaoning, 中国电信
+  - 141025 // Shenyang MAN,Liaoning,中国电信
   - 141157 // 广西 Telecom Nanning Wuxiang Yuanyang IDC
   - 141425 // 中国移动集团广东 communications corporation
   - 141429 // Agatha Network
@@ -4622,7 +4622,7 @@ asn_set:
   - 146792 // 上海 Shenfu信息科技有限公司
   - 146809 // Poly facility (北京) Technology 有限公司
   - 146812 // Deutsche Bank (China) 有限公司 上海 Branch
-  - 146814 // Hong Kong大学 of Science and Technology, Dongchung Town,
+  - 146814 // Hong Kong大学 of Science and Technology,Dongchung Town,
   - 146817 // 湖北 Feixun Network 有限公司
   - 146822 // 深圳市 Zhongyun Shujujishu Youxiangongsi
   - 146824 // GOLD SEA COMMUNICATIONS 有限公司
@@ -4710,7 +4710,7 @@ asn_set:
   - 23771 // 陕西广电网络
   - 23839 // 辽河油田电讯公司
   - 23840 // 天津先进信息产品有限公司
-  - 23841 // 6/F, No.3 Huatian Road, New Technology Industry Area
+  - 23841 // 6/F,No.3 Huatian Road,New Technology Industry Area
   - 23842 // 深圳市信息网络中心
   - 23844 // 北京光环新旺数码
   - 23848 // 深圳市平安通讯科技有限公司
@@ -4940,7 +4940,7 @@ asn_set:
   - 58854 // 厦门艾雅网络科技有限公司
   - 58859 // 深圳 WSUNet Technology 有限公司
   - 58862 // 微软（中国）有限公司
-  - 58863 // hijingshan District, 北京 to reunite the property the second floor
+  - 58863 // hijingshan District,北京 to reunite the property the second floor
   - 58866 // 中国金融认证局
   - 58879 // 上海安昌网络安全技术有限公司
   - 58962 // 四川世纪立新财务管理咨询有限公司
@@ -5006,7 +5006,7 @@ asn_set:
   - 63598 // 河北 Kun Time 网络科技有限公司.
   - 63603 // 北京HYCT网络有限公司
   - 63612 // 深圳前海鸟云计算有限公司
-  - 63614 // A4, 5th Floor, Tower C, Triumph Plaza, Unit A, No 143,
+  - 63614 // A4,5th Floor,Tower C,Triumph Plaza,Unit A,No 143,
   - 63615 // 通用（中国）有限公司
   - 63617 // 麦肯锡咨询公司上海
   - 63619 // 北京 Sankuai 云计算有限公司

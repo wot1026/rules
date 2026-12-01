@@ -1,12 +1,12 @@
 #!name=百度地图去广告
 #!desc=移除开屏广告、出行页面推广、周边页面推广、打车页面推广，精简我的页面。此插件需要IPA签名方可使用，App Store用户请勿使用此插件，务必点击下方主页链接查看详细教程。
 #App链接=https://apps.apple.com/app/id452186370
-#!author=可莉🅥[https://github.com/wot1026/rules/blob/X/Loon/Readme.md]
+#!author=可莉🅥[https://github.com/wot1026/rules/blob/main/README.md]
 #!tag=去广告
 #!system=
 #!system_version=
 #!loon_version=3.5.1(998)
-#!homepage=https://github.com/wot1026/rules/raw/X/Loon/Plugin/Kelee/BaiduMap_remove_ads.plugin
+#!homepage=https://github.com/wot1026/rules/raw/main/Loon/Plugin/Kelee/BaiduMap_remove_ads.plugin
 #!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/BaiduMap.png
 #!date=2026-10-02 13:57:49
 

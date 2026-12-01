@@ -1,12 +1,12 @@
 #!name=高德地图去广告
 #!desc=移除开屏广告、首页推荐、搜索推荐、打车广告、地点推荐及广告，精简我的页面。
 #App链接=https://apps.apple.com/app/id461703208
-#!author=可莉🅥[https://github.com/wot1026/rules/blob/X/Loon/Readme.md]
+#!author=可莉🅥[https://github.com/wot1026/rules/blob/main/README.md]
 #!tag=去广告
 #!system=
 #!system_version=
 #!loon_version=3.4.0(962)
-#!homepage=https://github.com/wot1026/rules/raw/X/Loon/Plugin/Kelee/Amap_remove_ads.plugin
+#!homepage=https://github.com/wot1026/rules/raw/main/Loon/Plugin/Kelee/Amap_remove_ads.plugin
 #!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Amap.png
 #!date=2026-10-20 12:06:08
 

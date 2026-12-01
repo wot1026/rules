@@ -1,8 +1,8 @@
 #!name=广告拦截&净化合集
 #!desc=(支持约730款APP/小程序)针对部分APP和小程序广告进行拦截，某些APP要清除缓存或者重新安装拦截广告才会生效！规则明细可以查看本插件的注释
-#!author=奶思[https://github.com/wot1026/rules/blob/X/Loon/Readme.md]
+#!author=奶思[https://github.com/wot1026/rules/blob/main/README.md]
 #!icon=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/AdblockPlus.png
-#!homepage=https://github.com/wot1026/rules/raw/X/Loon/Plugin/Kelee/BlockAds.plugin
+#!homepage=https://github.com/wot1026/rules/raw/main/Loon/Plugin/Kelee/BlockAds.plugin
 #!raw-url=https://github.com/fmz200/wool_scripts/raw/main/Loon/plugin/blockAds.plugin
 #!tg-channel=https://t.me/inaisi
 #!category=奶思的模块
