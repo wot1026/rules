@@ -167,11 +167,28 @@ jobs:
                 curl --connect-timeout 10 --max-time 30 -A "Surge iOS/3367" -f -L -o "rules-repo/Ruleset/$filename.list" "${files[$filename]}" || { echo "Download Failed: ${files[$filename]}"; exit 1; }
             done
         
+            # 补充规则集：直接取上游 Repcz/Tool 的 Surge 成品
+            extra=(
+                AdGuardChinese Ads_DiDiChuXing AppleCN AppleMedia AppleServers
+                Bahamut Blizzard ChinaIP Crypto Direct EA Emby FILTER_REGION
+                FitnessPlus Nintendo Porn Prevent_DNS_Leaks Proxy ProxyMedia
+                Reddit Talkatone Telegram_NoIP TikTok TronLink Trust UBI Xbox xAI
+            )
+            for filename in "${extra[@]}"; do
+                url="https://raw.githubusercontent.com/Repcz/Tool/X/Surge/Rules/$filename.list"
+                echo "Downloading: $url"
+                curl --connect-timeout 10 --max-time 30 -f -L -o "rules-repo/Ruleset/$filename.list" "$url" || { echo "Download Failed: $url"; exit 1; }
+            done
+
             echo "Files downloaded successfully."
         else
             echo "Unknown repository. Please run this script in the Tool repository."
             exit 1
         fi
+
+
+    - name: 统一规则写法
+      run: python3 rules-repo/scripts/normalize_rules.py rules-repo/Ruleset
 
 
     - name: Source创建
@@ -489,7 +506,7 @@ jobs:
               fi
 
               # 使用 curl 下载脚本
-              curl --connect-timeout 10 --max-time 30 -A "Surge iOS/3367" -L -o "Script/$script_name" "$script_url" || echo "Failed to download $script_url" >> error.log
+              curl --connect-timeout 10 --max-time 30 -A "Surge iOS/3367" -f -L -o "Script/$script_name" "$script_url" || echo "Failed to download $script_url" >> error.log
             done
           fi
         done
@@ -501,11 +518,14 @@ jobs:
         for file in *.plugin; do
           if [ "$file" ] ; then
 
+            # 修正之前已写入的旧分支链接（下载失败而保留的旧插件也一并处理）
+            sed -i -e 's|github\.com/wot1026/rules/blob/X/Loon/Readme\.md|github.com/wot1026/rules/blob/main/README.md|g' -e 's#github\.com/wot1026/rules/\(raw\|blob\)/X/#github.com/wot1026/rules/\1/main/#g' "$file"
+
             # 修改以 .js 结尾的脚本链接，删除一个文件夹部分
-            sed -i 's|https://kelee\.one/Resource/JavaScript/.*/\([^/]*\.js\)|https://github.com/wot1026/rules/raw/X/Loon/Plugin/Kelee/Script/\1|' "$file"
+            sed -i 's|https://kelee\.one/Resource/JavaScript/.*/\([^/]*\.js\)|https://github.com/wot1026/rules/raw/main/Loon/Plugin/Kelee/Script/\1|' "$file"
 
             # 修改 #!homepage 行（处理等号前可能有空格的情况）
-            sed -i 's|#!homepage\s*=\s*.*|#!homepage=https://github.com/wot1026/rules/raw/X/Loon/Plugin/Kelee/'"$file"'|g' "$file"
+            sed -i 's|#!homepage\s*=\s*.*|#!homepage=https://github.com/wot1026/rules/raw/main/Loon/Plugin/Kelee/'"$file"'|g' "$file"
 
             # 直接修改 #!openUrl 或 #!openurl 为 #App链接
             sed -i 's|^#!open[uU]rl\s*=\s*\(.*\)|#App链接=\1|' "$file"
@@ -513,11 +533,11 @@ jobs:
             # 判断是否有 []，如果有就替换最后一个 []，否则直接添加
             sed -i '/^#!author/{
             # 如果没有 []，在末尾添加新的链接
-            /^[^[]*$/ s|\(#!author\s*=\s*[^,]*\)$|\1[https://github.com/wot1026/rules/blob/X/Loon/Readme.md]|
+            /^[^[]*$/ s|\(#!author\s*=\s*[^,]*\)$|\1[https://github.com/wot1026/rules/blob/main/README.md]|
             # 如果有 []，替换最后一个 [] 内容
-            s|\(#!author\s*=\s*.*\)\[\([^]]*\)\]|\1[https://github.com/wot1026/rules/blob/X/Loon/Readme.md]|
+            s|\(#!author\s*=\s*.*\)\[\([^]]*\)\]|\1[https://github.com/wot1026/rules/blob/main/README.md]|
             # 如果有多个作者，只替换最后一个作者的 [] 或者加到末尾
-            s|\(#!author\s*=\s*.*\),\([^,]*\)\[\([^]]*\)\]|\1,\2[https://github.com/wot1026/rules/blob/X/Loon/Readme.md]|
+            s|\(#!author\s*=\s*.*\),\([^,]*\)\[\([^]]*\)\]|\1,\2[https://github.com/wot1026/rules/blob/main/README.md]|
             }' "$file"
 
           fi
@@ -526,7 +546,7 @@ jobs:
     - name: 单独复刻loon配置
       run: |
         mkdir -p rules-repo/Loon
-        curl --connect-timeout 10 --max-time 30 -L -o rules-repo/Loon/Loon.conf "https://github.com/Moli-X/Resources/raw/main/Loon/Loon.conf"
+        curl --connect-timeout 10 --max-time 30 -f -L -o rules-repo/Loon/Loon.conf "https://github.com/Moli-X/Resources/raw/main/Loon/Loon.conf" || echo "⚠️ 下载失败，保留旧文件"
 
 
 ###### Clash
@@ -552,9 +572,9 @@ jobs:
       run: |
         mkdir -p rules-repo/Clash/Meta
 
-        curl --connect-timeout 10 --max-time 30 -L -o rules-repo/Clash/Meta/Override.js "https://github.com/Repcz/Tool/raw/X/Clash/Meta/Override.js"
-        curl --connect-timeout 10 --max-time 30 -L -o rules-repo/Clash/Meta/MihomoParty.js "https://github.com/Moli-X/Resources/raw/main/Clash/Script/MihomoParty.js"
-        curl --connect-timeout 10 --max-time 30 -L -o rules-repo/Clash/Meta/MihomoParty.yaml "https://github.com/Moli-X/Resources/raw/main/Clash/MihomoParty.yaml"
+        curl --connect-timeout 10 --max-time 30 -f -L -o rules-repo/Clash/Meta/Override.js "https://github.com/Repcz/Tool/raw/X/mihomo/Client/Override/Override.js" || echo "⚠️ 下载失败，保留旧文件"
+        curl --connect-timeout 10 --max-time 30 -f -L -o rules-repo/Clash/Meta/MihomoParty.js "https://github.com/Moli-X/Resources/raw/main/Clash/Script/MihomoParty.js" || echo "⚠️ 下载失败，保留旧文件"
+        curl --connect-timeout 10 --max-time 30 -f -L -o rules-repo/Clash/Meta/MihomoParty.yaml "https://github.com/Moli-X/Resources/raw/main/Clash/MihomoParty.yaml" || echo "⚠️ 下载失败，保留旧文件"
 
 ###### QuantumultX
 
@@ -572,7 +592,7 @@ jobs:
     - name: 单独复刻QX配置
       run: |
         mkdir -p rules-repo/QuantumultX
-        curl --connect-timeout 10 --max-time 30 -L -o rules-repo/QuantumultX/QuantumultX.conf "https://github.com/GodMoli/QuanX/raw/main/File/Auto.conf"
+        curl --connect-timeout 10 --max-time 30 -f -L -o rules-repo/QuantumultX/QuantumultX.conf "https://github.com/GodMoli/QuanX/raw/main/File/Auto.conf" || echo "⚠️ 下载失败，保留旧文件"
 
 ###### Surge
 
@@ -593,7 +613,7 @@ jobs:
     - name: 单独复刻Surge配置
       run: |
         mkdir -p rules-repo/Surge
-        curl --connect-timeout 10 --max-time 30 -L -o rules-repo/Surge/SurgePRO.conf "https://github.com/Moli-X/Resources/raw/main/Surge/SurgePRO.conf"
+        curl --connect-timeout 10 --max-time 30 -f -L -o rules-repo/Surge/SurgePRO.conf "https://github.com/Moli-X/Resources/raw/main/Surge/SurgePRO.conf" || echo "⚠️ 下载失败，保留旧文件"
 
 ###### Shadowrocket
 
@@ -615,7 +635,7 @@ jobs:
     - name: 单独复刻Shadowrocket配置
       run: |
         mkdir -p rules-repo/Shadowrocket
-        curl --connect-timeout 10 --max-time 30 -L -o rules-repo/Shadowrocket/Shadowrocket.conf "https://raw.githubusercontent.com/Moli-X/Shadowrocket/Master/Rewite/Shadowrocket.conf"
+        curl --connect-timeout 10 --max-time 30 -f -L -o rules-repo/Shadowrocket/Shadowrocket.conf "https://raw.githubusercontent.com/Moli-X/Shadowrocket/Master/Rewite/Shadowrocket.conf" || echo "⚠️ 下载失败，保留旧文件"
 
 
 
@@ -661,12 +681,12 @@ jobs:
     - name: 复刻GeoIP规则
       run: |
         mkdir -p rules-repo/GeoIP
-        curl --connect-timeout 10 --max-time 120 -L -o rules-repo/GeoIP/CN_Country.mmdb "https://github.com/Hackl0us/GeoIP2-CN/raw/release/Country.mmdb"
-        curl --connect-timeout 10 --max-time 120 -L -o rules-repo/GeoIP/Global_Country.mmdb "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/Country.mmdb"
-        curl --connect-timeout 10 --max-time 120 -L -o rules-repo/GeoIP/geoip-lite.dat "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geoip-lite.dat"
-        curl --connect-timeout 10 --max-time 120 -L -o rules-repo/GeoIP/geosite.dat "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geosite.dat"
-        curl --connect-timeout 10 --max-time 120 -L -o rules-repo/GeoIP/country-lite.mmdb "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/country-lite.mmdb"
-        curl --connect-timeout 10 --max-time 120 -L -o rules-repo/GeoIP/GeoLite2-ASN.mmdb "https://github.com/xishang0128/geoip/releases/download/latest/GeoLite2-ASN.mmdb"
+        curl --connect-timeout 10 --max-time 120 -f -L -o rules-repo/GeoIP/CN_Country.mmdb "https://github.com/Hackl0us/GeoIP2-CN/raw/release/Country.mmdb" || echo "⚠️ 下载失败，保留旧文件"
+        curl --connect-timeout 10 --max-time 120 -f -L -o rules-repo/GeoIP/Global_Country.mmdb "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/Country.mmdb" || echo "⚠️ 下载失败，保留旧文件"
+        curl --connect-timeout 10 --max-time 120 -f -L -o rules-repo/GeoIP/geoip-lite.dat "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geoip-lite.dat" || echo "⚠️ 下载失败，保留旧文件"
+        curl --connect-timeout 10 --max-time 120 -f -L -o rules-repo/GeoIP/geosite.dat "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geosite.dat" || echo "⚠️ 下载失败，保留旧文件"
+        curl --connect-timeout 10 --max-time 120 -f -L -o rules-repo/GeoIP/country-lite.mmdb "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/country-lite.mmdb" || echo "⚠️ 下载失败，保留旧文件"
+        curl --connect-timeout 10 --max-time 120 -f -L -o rules-repo/GeoIP/GeoLite2-ASN.mmdb "https://github.com/xishang0128/geoip/releases/download/latest/GeoLite2-ASN.mmdb" || echo "⚠️ 下载失败，保留旧文件"
 
 
 
@@ -692,7 +712,7 @@ jobs:
 #         sed -n '/<table>/,/<\/table>/p' >> rules-repo/Loon/Readme.md
     
 #         # 替换 Lpx 部分
-#         sed -i 's|https://kelee.one/Tool/Loon/Lpx|https://github.com/wot1026/rules/raw/X/Loon/Plugin/Kelee|g' rules-repo/Loon/Readme.md
+#         sed -i 's|https://kelee.one/Tool/Loon/Lpx|https://github.com/wot1026/rules/raw/main/Loon/Plugin/Kelee|g' rules-repo/Loon/Readme.md
 
     
     
