@@ -1,5 +1,5 @@
 # 规则名称: CDN
-# 规则统计: 4799
+# 规则统计: 4801
 
 DOMAIN,0x0.st
 DOMAIN,3dna.nationbuilder.com
@@ -1316,6 +1316,7 @@ DOMAIN,dev.visualwebsiteoptimizer.com
 DOMAIN,devicons.railway.com
 DOMAIN,devnull.perfops.net
 DOMAIN,dh-site.b-cdn.net
+DOMAIN,digitalassets.tesla.com
 DOMAIN,digitalhub.fifa.com
 DOMAIN,dims.apnews.com
 DOMAIN,disco-static.productessentials.app
@@ -1716,6 +1717,7 @@ DOMAIN,images.anandtech.com
 DOMAIN,images.applegamingwiki.com
 DOMAIN,images.arigatotravel.com
 DOMAIN,images.axios.com
+DOMAIN,images.barrons.com
 DOMAIN,images.bfmtv.com
 DOMAIN,images.blackmagicdesign.com
 DOMAIN,images.blockscan.com
@@ -4788,13 +4790,13 @@ DOMAIN-WILDCARD,vip-videoprem*-thumbnail?.fc2.com
 
 #
 # $content-hash-v1$:7O-oDzY9NChfBe2YFy0xRDd5z6Xg4PRnGKIqGyz5d-Y$
-# $content-hash-v1$:lXtBEOA45zhzizTcqu4mXnm-kuj9qZpjCRXWOYTrAvQ$
+# $content-hash-v1$:Pu7k7A-RDdEpm37YQwJDuAiXoPx2yryNs0sc09RGjVc$
 # GitHub: https://github.com/SukkaW/Surge
 # Homepage: https://ruleset.skk.moe
 # Last Updated: 2026-11-30T09:44:05.913Z
-# Last Updated: 2026-12-02T05:29:19.412Z
+# Last Updated: 2026-12-05T06:56:41.931Z
 # License: AGPL 3.0
-# Size: 4699
+# Size: 4701
 # Size: 86
 # Sukka's Ruleset - CDN Domains
 # This file contains object storage and static assets CDN domains.
