@@ -1,5 +1,5 @@
 # 规则名称: ProxyGFW
-# 规则统计: 7604
+# 规则统计: 7606
 
 no_resolve: true
 
@@ -982,6 +982,7 @@ domain_suffix_set:
   - busu.org
   - busytrade.com
   - buugaa.com
+  - buygpt.pro
   - buzzhand.com
   - buzzhand.net
   - buzzorange.com
@@ -1385,6 +1386,7 @@ domain_suffix_set:
   - codeskulptor.org
   - cofacts.tw
   - coffeemanga.to
+  - cohere.com
   - coin2co.in
   - coinbase.com
   - coinbene.com
