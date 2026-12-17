@@ -1,7 +1,6 @@
 # 规则名称: ChinaDomain
-# 规则统计: 887
+# 规则统计: 886
 
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,acg.tv
 DOMAIN,app.jianguoyun.com
 DOMAIN,app.viayoo.com
@@ -878,12 +877,12 @@ DOMAIN-SUFFIX,zuoyebang.com
 DOMAIN-SUFFIX,zybang.com
 DOMAIN-WILDCARD,qhimgs?.com
 #
-# $content-hash-v1$:feGRvqvZ0-7pZqWIATsZBfEnK17qvzSWJxO6jLMruRw$
+# $content-hash-v1$:4u3urknLCigc483jQ8VYZVIqTdPvqRmA2-VTWwZ6XK8$
 # GitHub: https://github.com/SukkaW/Surge
 # Homepage: https://ruleset.skk.moe
-# Last Updated: 2026-12-03T09:04:02.344Z
+# Last Updated: 2026-12-17T15:29:00.514Z
 # License: AGPL 3.0
-# Size: 879
+# Size: 878
 # Sukka's Ruleset - Domestic Domains
 # This file contains known addresses that are avaliable in the Mainland China.
 ################## EOF ##################

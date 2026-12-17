@@ -1,10 +1,9 @@
 # 规则名称: CDN
-# 规则统计: 4804
+# 规则统计: 4803
 
 DOMAIN,0x0.st
 DOMAIN,3dna.nationbuilder.com
 DOMAIN,4gtvimg2.4gtv.tv
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,a-cdn.anthropic.com
 DOMAIN,a-tiles.locationiq.com
 DOMAIN,a.deviantart.net
@@ -4792,15 +4791,15 @@ DOMAIN-WILDCARD,video?-thumbnail?.liaoningmovie.net
 DOMAIN-WILDCARD,vip-videoprem*-thumbnail?.fc2.com
 
 #
-# $content-hash-v1$:7O-oDzY9NChfBe2YFy0xRDd5z6Xg4PRnGKIqGyz5d-Y$
-# $content-hash-v1$:qv9VU0hNbjNVbsqHX5g4Iq0CQLyb4zxBbmzXI3mOC4s$
+# $content-hash-v1$:8hWworXUeN3u-Ba3Rl1jjkG5FSD6ULtqKpbQvPOx9DA$
+# $content-hash-v1$:FapLvrLKiDszSlWZqY9f-wO4U2qTlkhf-h-ltaOPJCs$
 # GitHub: https://github.com/SukkaW/Surge
 # Homepage: https://ruleset.skk.moe
-# Last Updated: 2026-11-30T09:44:05.913Z
-# Last Updated: 2026-12-05T16:16:06.338Z
+# Last Updated: 2026-12-17T15:29:00.422Z
+# Last Updated: 2026-12-17T15:29:00.687Z
 # License: AGPL 3.0
-# Size: 4704
-# Size: 86
+# Size: 4703
+# Size: 85
 # Sukka's Ruleset - CDN Domains
 # This file contains object storage and static assets CDN domains.
 ################## EOF ##################
