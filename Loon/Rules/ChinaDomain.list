@@ -1,5 +1,5 @@
 # 规则名称: ChinaDomain
-# 规则统计: 889
+# 规则统计: 892
 
 DOMAIN,acg.tv
 DOMAIN,app.jianguoyun.com
@@ -93,6 +93,8 @@ DOMAIN-SUFFIX,6.cn
 DOMAIN-SUFFIX,6600.org
 DOMAIN-SUFFIX,66law.cn
 DOMAIN-SUFFIX,71.am.com
+DOMAIN-SUFFIX,71edge.com
+DOMAIN-SUFFIX,71edge.net
 DOMAIN-SUFFIX,7766.org
 DOMAIN-SUFFIX,8686c.com
 DOMAIN-SUFFIX,88.com
@@ -810,6 +812,7 @@ DOMAIN-SUFFIX,wpscdn.cn
 DOMAIN-SUFFIX,wpscdn.com
 DOMAIN-SUFFIX,wscn.net
 DOMAIN-SUFFIX,wukong.com
+DOMAIN-SUFFIX,wxlivecdn.com
 DOMAIN-SUFFIX,x3322.net
 DOMAIN-SUFFIX,xhscdn.com
 DOMAIN-SUFFIX,xiachufang.com
@@ -880,12 +883,12 @@ USER-AGENT,%E4%BC%98%E9%85%B7*
 USER-AGENT,%E6%89%8B%E6%9C%BA%E6%B7%98%E5%AE%9D*
 USER-AGENT,TeslaMap
 #
-# $content-hash-v1$:4u3urknLCigc483jQ8VYZVIqTdPvqRmA2-VTWwZ6XK8$
+# $content-hash-v1$:29g_gqWOdudfuDBfjDpRBU71GO_dFJPsrMzidGElJiM$
 # GitHub: https://github.com/SukkaW/Surge
 # Homepage: https://ruleset.skk.moe
-# Last Updated: 2026-12-17T15:29:00.514Z
+# Last Updated: 2026-12-23T08:22:26.171Z
 # License: AGPL 3.0
-# Size: 878
+# Size: 881
 # Sukka's Ruleset - Domestic Domains
 # This file contains known addresses that are avaliable in the Mainland China.
 ################## EOF ##################

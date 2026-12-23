@@ -1,5 +1,5 @@
 # 规则名称: AI
-# 规则统计: 60
+# 规则统计: 61
 
 domain_set:
   - ai.google.dev
@@ -17,6 +17,7 @@ domain_set:
   - daily-cloudcode-pa.googleapis.com
   - daily-cloudcode-pa.sandbox.googleapis.com
   - gateway.ai.cloudflare.com
+  - geminiweb-pa.clients6.google.com
   - jules.google.com
   - openrouter.ai
   - robinfrontend-pa.googleapis.com
