@@ -1,5 +1,5 @@
 # 规则名称: ChinaDomain
-# 规则统计: 889
+# 规则统计: 891
 
 DOMAIN,acg.tv
 DOMAIN,app.jianguoyun.com
@@ -500,6 +500,7 @@ DOMAIN-SUFFIX,ksosoft.com
 DOMAIN-SUFFIX,ksurl.cn
 DOMAIN-SUFFIX,ksyun.com
 DOMAIN-SUFFIX,ku6.com
+DOMAIN-SUFFIX,kuaishou.cn
 DOMAIN-SUFFIX,kuaishou.com
 DOMAIN-SUFFIX,kuaishouzt.com
 DOMAIN-SUFFIX,kugou.com
@@ -722,6 +723,7 @@ DOMAIN-SUFFIX,soufunimg.com
 DOMAIN-SUFFIX,soulapp.cn
 DOMAIN-SUFFIX,speedtest.cn
 DOMAIN-SUFFIX,sspai.com
+DOMAIN-SUFFIX,ssrcdn.com
 DOMAIN-SUFFIX,staticdn.net
 DOMAIN-SUFFIX,steam.clngaa.com
 DOMAIN-SUFFIX,steam.ksyna.com
@@ -880,12 +882,12 @@ DOMAIN-SUFFIX,zuoyebang.com
 DOMAIN-SUFFIX,zybang.com
 DOMAIN-WILDCARD,qhimgs?.com
 #
-# $content-hash-v1$:29g_gqWOdudfuDBfjDpRBU71GO_dFJPsrMzidGElJiM$
+# $content-hash-v1$:9kCld5VnbFL0QyMjsB1musxTjqME5ygVvF9KYua1NVs$
 # GitHub: https://github.com/SukkaW/Surge
 # Homepage: https://ruleset.skk.moe
-# Last Updated: 2026-12-23T08:22:26.171Z
+# Last Updated: 2026-12-26T15:44:36.710Z
 # License: AGPL 3.0
-# Size: 881
+# Size: 883
 # Sukka's Ruleset - Domestic Domains
 # This file contains known addresses that are avaliable in the Mainland China.
 ################## EOF ##################

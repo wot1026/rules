@@ -1,5 +1,5 @@
 # 规则名称: CDN
-# 规则统计: 4804
+# 规则统计: 4807
 
 DOMAIN,0x0.st
 DOMAIN,3dna.nationbuilder.com
@@ -165,6 +165,7 @@ DOMAIN,assets.cloudpilot.ai
 DOMAIN,assets.cmcmarkets.com
 DOMAIN,assets.codeguru.com
 DOMAIN,assets.codepen.io
+DOMAIN,assets.coderabbit.ai
 DOMAIN,assets.coinbase.com
 DOMAIN,assets.coingecko.com
 DOMAIN,assets.context.ly
@@ -2176,6 +2177,7 @@ DOMAIN,media.infosec.exchange
 DOMAIN,media.inhumanity.com
 DOMAIN,media.invisioncic.com
 DOMAIN,media.istockphoto.com
+DOMAIN,media.jewelfeed.com
 DOMAIN,media.karousell.com
 DOMAIN,media.kit.com
 DOMAIN,media.lantern.io
@@ -3808,6 +3810,7 @@ DOMAIN-SUFFIX,edgeone.app
 DOMAIN-SUFFIX,edgestorewebcdn.azureedge.net
 DOMAIN-SUFFIX,eggjs.org
 DOMAIN-SUFFIX,ehgt.org
+DOMAIN-SUFFIX,elfsightcdn.com
 DOMAIN-SUFFIX,els-cdn.com
 DOMAIN-SUFFIX,embedgram.com
 DOMAIN-SUFFIX,emotivecdn.io
@@ -4792,14 +4795,14 @@ DOMAIN-WILDCARD,video?-thumbnail?.liaoningmovie.net
 DOMAIN-WILDCARD,vip-videoprem*-thumbnail?.fc2.com
 
 #
+# $content-hash-v1$:DNbNDEkfaDHZWUTTw1JH2Sd6Jk5SaA4QVnnz7ELI6ZI$
 # $content-hash-v1$:FapLvrLKiDszSlWZqY9f-wO4U2qTlkhf-h-ltaOPJCs$
-# $content-hash-v1$:jVhKo7Rt7_3Wa9oHVWbu9BQS4ipivksy0aFsjtCjqaA$
 # GitHub: https://github.com/SukkaW/Surge
 # Homepage: https://ruleset.skk.moe
 # Last Updated: 2026-12-17T15:29:00.422Z
-# Last Updated: 2026-12-24T12:55:00.849Z
+# Last Updated: 2026-12-26T15:44:36.868Z
 # License: AGPL 3.0
-# Size: 4704
+# Size: 4707
 # Size: 85
 # Sukka's Ruleset - CDN Domains
 # This file contains object storage and static assets CDN domains.
