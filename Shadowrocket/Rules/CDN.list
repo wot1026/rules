@@ -1,5 +1,5 @@
 # 规则名称: CDN
-# 规则统计: 4811
+# 规则统计: 4812
 
 DOMAIN,0x0.st
 DOMAIN,3dna.nationbuilder.com
@@ -3388,6 +3388,7 @@ DOMAIN,wac-cdn.atlassian.com
 DOMAIN,waitlisted.co
 DOMAIN,wall-ui-cdn.p.aws.economist.com
 DOMAIN,wandi-6402.kxcdn.com
+DOMAIN,watch.tableplus.com
 DOMAIN,wcpstatic.microsoft.com
 DOMAIN,wctour-images.worldchess.com
 DOMAIN,weather.istatmenus.app
@@ -4799,14 +4800,14 @@ DOMAIN-WILDCARD,video?-thumbnail?.liaoningmovie.net
 DOMAIN-WILDCARD,vip-videoprem*-thumbnail?.fc2.com
 
 #
+# $content-hash-v1$:6GqF4LVPLGnswwqjUqPhZD5GbpDbWF4XeFnc8mDJ828$
 # $content-hash-v1$:FapLvrLKiDszSlWZqY9f-wO4U2qTlkhf-h-ltaOPJCs$
-# $content-hash-v1$:rkJocqNrHKH5fDi0jMaRJR1aNMNJQtkhteppB373rbw$
 # GitHub: https://github.com/SukkaW/Surge
 # Homepage: https://ruleset.skk.moe
 # Last Updated: 2026-12-17T15:29:00.422Z
-# Last Updated: 2026-12-27T10:35:05.782Z
+# Last Updated: 2026-12-30T15:24:19.783Z
 # License: AGPL 3.0
-# Size: 4711
+# Size: 4712
 # Size: 85
 # Sukka's Ruleset - CDN Domains
 # This file contains object storage and static assets CDN domains.
